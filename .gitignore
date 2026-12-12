@@ -3,3 +3,6 @@ __pycache__/
 .DS_Store
 .venv/
 mlruns/
+reports/report.pdf
+reports/report.tex
+reports/report_overleaf.zip

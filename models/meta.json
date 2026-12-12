@@ -1,0 +1,27 @@
+{
+  "version": "20261212-080215",
+  "features": [
+    "age",
+    "trestbps",
+    "chol",
+    "thalch",
+    "oldpeak",
+    "sex",
+    "fbs",
+    "exang",
+    "cp_asymptomatic",
+    "cp_atypical angina",
+    "cp_non-anginal",
+    "cp_typical angina",
+    "restecg_lv hypertrophy",
+    "restecg_normal",
+    "restecg_st-t abnormality"
+  ],
+  "threshold": 0.5,
+  "threshold_female": 0.25,
+  "metrics": {
+    "auc": 0.8845847282002232,
+    "accuracy": 0.7934782608695652,
+    "tpr_gap_sex": 0.08791208791208782
+  }
+}

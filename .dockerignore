@@ -1,0 +1,9 @@
+data/
+notebooks/
+reports/
+mlruns/
+tests/
+models/archive/
+.git/
+.github/
+**/__pycache__/

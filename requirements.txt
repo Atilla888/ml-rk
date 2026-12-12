@@ -1,0 +1,12 @@
+# API
+-r requirements-api.txt
+# ноутбуки, обучение, тесты
+torch==2.14.1
+matplotlib==3.11.2
+kagglehub==1.0.2
+mlflow-skinny==3.18.0
+nbconvert==7.17.1
+ipykernel==7.3.0
+pytest==9.2.0
+httpx==0.29.0
+ruff==0.17.6
